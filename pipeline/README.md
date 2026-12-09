@@ -37,4 +37,4 @@ League: ESPN 168095. Site: https://jjpins85-bot.github.io/real-life/
 1. Add the new owners (if any) to `NICK` in `refresh.py`, and bios to `data/bios.csv`.
 2. After the draft, run the pull with `LAST = 0` so `refresh.py` writes the draft rows (expected finish uses past non-keeper picks).
 3. Copy `odds<last year>.csv` handling: `odds.py <Y>` writes `odds<Y>.csv` and `upcoming<Y>.csv`; the page reads `odds2026`/`upcoming2026`/`lineups2026` by name, so update those dataset ids in `page.html` (and the dashboard) when the year turns over.
-4. Check ESPN settings (playoff team count, seeding rule, regular-season length) still match the constants at the top of `odds.py` and `scenarios.py`.
+4. Check ESPN settings (`view=mSettings`: playoffTeamCount, playoffSeedingRule, regular-season length) still match the code: `PT = 6` in `odds.py`, the hard-coded 6-team bracket in `scenarios.py`, and the schedule split in `refresh.py`.
