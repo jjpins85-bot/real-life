@@ -1,0 +1,4 @@
+data/espn*.json
+data/scenarios_*.json
+__pycache__/
+*.tmp.html

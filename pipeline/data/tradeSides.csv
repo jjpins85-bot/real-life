@@ -1,0 +1,77 @@
+season,week,trade_id,owner,role,partner,record_at_trade,playoff_odds_before,received,future_keepers_received,future_keepers_given,kept_in,kept_out,next_year_pts_of_keepers,starter_pts_received_rest_of_season,made_playoffs,final_finish,won_title
+2018,8,2018-T1,Jason,Seller,Joe,2-5,0.043,Tevin Coleman (RB); Zach Ertz (TE); Tre'Quan Smith (WR),0,0,0,0,,122.3,Y,6,N
+2018,8,2018-T1,Joe,Buyer,Jason,3-4,0.32,Aaron Rodgers (QB); David Njoku (TE); Alex Collins (RB),0,0,0,0,,232.0,N,9,N
+2018,10,2018-T2,Joe,Buyer,Keith,5-4,0.615,Le'Veon Bell (RB); Corey Davis (WR),0,0,0,0,,16.4,N,9,N
+2018,10,2018-T2,Keith,Seller,Joe,2-7,0.0,Courtland Sutton (WR); Chester Rogers (WR),0,0,0,0,,14.5,N,12,N
+2018,10,2018-T3,Jason,Even swap,Simon,3-6,0.08,George Kittle (TE) *kept*; Cam Newton (QB),1,0,1,0,143.5,104.1,Y,6,N
+2018,10,2018-T3,Simon,Even swap,Jason,2-7,0.011,Kenyan Drake (RB); Mike Williams (WR),0,1,0,1,,104.4,N,10,N
+2018,10,2018-T4,Brent,Buyer,Simon,6-3,0.82,David Johnson (RB); Julio Jones (WR),0,1,0,1,,169.7,Y,1,Y
+2018,10,2018-T4,Simon,Seller,Brent,2-7,0.011,Kerryon Johnson (RB); Nick Chubb (RB) *kept*,1,0,1,0,233.2,128.4,N,10,N
+2019,1,2019-T1,Jason,Preseason swap,Justin,0-0,0.498,David Johnson (RB); Kalen Ballage (RB),0,0,0,0,,90.5,N,8,N
+2019,1,2019-T1,Justin,Preseason swap,Jason,0-0,0.498,Devonta Freeman (RB); Julian Edelman (WR),0,0,0,0,,291.0,N,9,N
+2019,9,2019-T2,Colin,Buyer,Jason,5-3,0.73,Jared Goff (QB),0,0,0,0,,3.7,Y,5,N
+2019,9,2019-T2,Jason,Seller,Colin,3-5,0.199,Derek Carr (QB),0,0,0,0,,19.6,N,8,N
+2019,9,2019-T3,Mike,Seller,Moose,2-6,0.017,Austin Ekeler (RB) *kept*; T.J. Hockenson (TE),1,0,1,0,111.3,84.7,N,10,N
+2019,9,2019-T3,Moose,Buyer,Mike,4-4,0.688,DeAndre Hopkins (WR); Travis Kelce (TE); Latavius Murray (RB),0,1,0,1,,173.3,Y,6,N
+2019,10,2019-T4,Denny,Seller,Keith,3-6,0.007,Chris Godwin Jr. (WR) *kept*,1,0,1,0,128.0,78.7,N,11,N
+2019,10,2019-T4,Keith,Buyer,Denny,6-3,0.988,Leonard Fournette (RB); Davante Adams (WR),0,1,0,1,,145.3,Y,4,N
+2019,10,2019-T5,Joe,Buyer,Marchozzi,7-2,1.0,Saquon Barkley (RB); Amari Cooper (WR),0,0,0,0,,130.1,Y,1,Y
+2019,10,2019-T5,Marchozzi,Seller,Joe,3-6,0.009,Emmanuel Sanders (WR); Tyler Lockett (WR),0,0,0,0,,79.6,N,12,N
+2020,6,2020-T1,Bill,Even swap,Jason,2-3,0.395,Joe Burrow (QB),0,0,0,0,,0.0,Y,2,N
+2020,6,2020-T1,Jason,Even swap,Bill,2-3,0.343,Zack Moss (RB),0,0,0,0,,39.4,N,11,N
+2020,10,2020-T2,Jason,Even swap,Justin,3-6,0.245,Chris Carson (RB),0,0,0,0,,59.5,N,11,N
+2020,10,2020-T2,Justin,Even swap,Jason,3-6,0.028,AJ Dillon (RB),0,0,0,0,,0.0,N,8,N
+2020,10,2020-T3,Bill,Buyer,Marchozzi,6-3,0.989,Miles Sanders (RB),0,2,0,2,,75.9,Y,2,N
+2020,10,2020-T3,Marchozzi,Seller,Bill,0-9,0.0,Damien Harris (RB) *kept*; Tee Higgins (WR) *kept*,2,0,2,0,355.2,88.8,N,12,N
+2020,10,2020-T4,Jason,Even swap,Simon,3-6,0.245,Leonard Fournette (RB); Tyler Lockett (WR); Benny Snell Jr. (RB),0,1,0,1,,74.4,N,11,N
+2020,10,2020-T4,Simon,Even swap,Jason,3-6,0.048,Jerry Jeudy (WR); George Kittle (TE) *kept*,1,0,1,0,133.0,31.9,N,9,N
+2020,10,2020-T5,Bill,Buyer,Simon,6-3,0.989,DeAndre Hopkins (WR); Nick Chubb (RB) *kept*,1,0,1,0,205.3,209.6,Y,2,N
+2020,10,2020-T5,Simon,Seller,Bill,3-6,0.048,James Robinson (RB),0,1,0,1,,82.9,N,9,N
+2020,10,2020-T6,Justin,Seller,Moose,3-6,0.028,Alexander Mattison (RB); Brandon Aiyuk (WR) *kept*,1,0,1,0,116.3,58.5,N,8,N
+2020,10,2020-T6,Moose,Buyer,Justin,8-1,1.0,Ezekiel Elliott (RB); JuJu Smith-Schuster (WR),0,1,0,1,,32.7,Y,3,N
+2020,10,2020-T7,Joe,Buyer,Marchozzi,6-3,0.956,Michael Thomas (WR),0,0,0,0,,41.1,Y,4,N
+2020,10,2020-T7,Marchozzi,Seller,Joe,0-9,0.0,Boston Scott (RB); Parris Campbell (WR),0,0,0,0,,0.0,N,12,N
+2021,1,2021-T1,Jason,Preseason swap,Justin,0-0,0.498,Diontae Johnson (WR); Dalvin Cook (RB),0,0,0,0,,180.6,N,8,N
+2021,1,2021-T1,Justin,Preseason swap,Jason,0-0,0.497,Davante Adams (WR); Chris Carson (RB),0,0,0,0,,153.5,N,9,N
+2021,6,2021-T2,Justin,Even swap,Moose,3-2,0.476,Aaron Rodgers (QB),0,0,0,0,,178.6,N,9,N
+2021,6,2021-T2,Moose,Even swap,Justin,3-2,0.543,Josh Jacobs (RB),0,0,0,0,,102.0,Y,1,Y
+2021,7,2021-T3,Justin,Even swap,Moose,4-2,0.628,Mike Davis (RB),0,0,0,0,,9.4,N,9,N
+2021,7,2021-T3,Moose,Even swap,Justin,4-2,0.622,Russell Wilson (QB); Kirk Cousins (QB),0,0,0,0,,55.9,Y,1,Y
+2021,11,2021-T4,Jason,Seller,Joe,4-6,0.232,Rhamondre Stevenson (RB); CeeDee Lamb (WR) *kept*,1,0,1,0,204.6,46.3,N,8,N
+2021,11,2021-T4,Joe,Buyer,Jason,4-6,0.532,Alexander Mattison (RB); Diontae Johnson (WR); Dalvin Cook (RB),0,1,0,1,,192.2,Y,5,N
+2022,9,2022-T1,Denny,Buyer,Moose,5-3,0.89,Cooper Kupp (WR),0,1,0,1,,20.7,N,10,N
+2022,9,2022-T1,Moose,Seller,Denny,2-6,0.033,Kenneth Walker III (RB) *kept*,1,0,1,0,172.4,55.4,N,7,N
+2022,11,2022-T2,Jason,Seller,Justin,3-7,0.012,Kareem Hunt (RB); Justin Jefferson (WR) *kept*,1,0,1,0,144.2,126.5,N,12,N
+2022,11,2022-T2,Justin,Buyer,Jason,5-5,0.81,Christian McCaffrey (RB); CeeDee Lamb (WR),0,1,0,1,,215.9,Y,1,Y
+2022,11,2022-T3,Justin,Buyer,Moose,5-5,0.81,Leonard Fournette (RB); Gabe Davis (WR),0,0,0,0,,15.3,Y,1,Y
+2022,11,2022-T3,Moose,Seller,Justin,3-7,0.013,Michael Pittman Jr. (WR); Trevor Lawrence (QB),0,0,0,0,,104.4,N,7,N
+2023,10,2023-T1,Mike,Buyer,Moose,6-3,0.89,Christian McCaffrey (RB); Tony Pollard (RB),0,1,0,1,,238.5,Y,2,N
+2023,10,2023-T1,Moose,Seller,Mike,2-7,0.056,Jerry Jeudy (WR); De'Von Achane (RB) *kept*,1,0,1,0,225.9,78.0,N,10,N
+2024,7,2024-T1,Jason,Buyer,Joe,3-3,0.353,Tank Dell (WR); Diontae Johnson (WR); Chuba Hubbard (RB) *kept*,1,0,1,0,95.4,136.4,Y,2,N
+2024,7,2024-T1,Joe,Seller,Jason,1-5,0.012,JuJu Smith-Schuster (WR); Rashee Rice (WR),0,1,0,1,,0.0,N,11,N
+2024,8,2024-T2,Joe,Seller,Simon,1-6,0.006,Jayden Daniels (QB); Puka Nacua (WR) *kept*; Rico Dowdle (RB); Bucky Irving (RB) *kept*,2,0,2,0,369.5,577.6,N,11,N
+2024,8,2024-T2,Simon,Buyer,Joe,4-3,0.616,Christian McCaffrey (RB); DK Metcalf (WR); Lamar Jackson (QB),0,2,0,2,,286.7,Y,4,N
+2024,11,2024-T3,Denny,Seller,Jason,3-7,0.0,J.K. Dobbins (RB); Tank Dell (WR),0,0,0,0,,53.4,N,7,N
+2024,11,2024-T3,Jason,Buyer,Denny,6-4,0.772,Cooper Kupp (WR); Jonathan Taylor (RB),0,0,0,0,,155.0,Y,2,N
+2024,11,2024-T4,Marchozzi,Seller,Mike,3-7,0.001,Zay Flowers (WR); Jonathon Brooks (RB),0,0,0,0,,44.3,N,10,N
+2024,11,2024-T4,Mike,Buyer,Marchozzi,7-3,0.992,Joe Mixon (RB),0,0,0,0,,70.7,Y,3,N
+2024,11,2024-T5,Colin,Seller,Mike,5-5,0.253,David Montgomery (RB),0,1,0,1,,65.1,N,12,N
+2024,11,2024-T5,Mike,Buyer,Colin,7-3,0.992,Tyrone Tracy Jr. (RB) *kept*,1,0,1,0,126.8,39.1,Y,3,N
+2024,12,2024-T6,Justin,Seller,Mike,4-7,0.037,Terry McLaurin (WR); Cedric Tillman (WR),0,0,0,0,,70.1,N,8,N
+2024,12,2024-T6,Mike,Buyer,Justin,8-3,1.0,Ja'Marr Chase (WR); Eagles D/ST (D/ST),0,0,0,0,,87.3,Y,3,N
+2025,8,2025-T1,Joe,Buyer,Justin,6-1,0.999,Bijan Robinson (RB),0,1,0,0,,156.6,Y,1,Y
+2025,8,2025-T1,Justin,Seller,Joe,2-5,0.096,Travis Hunter (WR); Bucky Irving (RB) *likely kept*,1,0,0,0,,45.7,N,11,N
+2025,11,2025-T2,Brent,Buyer,Jason,5-5,0.462,Josh Jacobs (RB); Emeka Egbuka (WR) *likely kept*; George Kittle (TE),1,1,0,0,,143.4,Y,2,N
+2025,11,2025-T2,Jason,Seller,Brent,3-7,0.072,Jaxon Smith-Njigba (WR) *likely kept*; Michael Penix Jr. (QB); Cedric Tillman (WR),1,1,0,0,,104.2,N,10,N
+2025,11,2025-T3,Jason,Seller,Moose,3-7,0.072,Tucker Kraft (TE),0,0,0,0,,0.0,N,10,N
+2025,11,2025-T3,Moose,Buyer,Jason,5-5,0.881,Zach Charbonnet (RB),0,0,0,0,,74.7,Y,5,N
+2025,11,2025-T4,Denny,Buyer,Justin,6-4,0.782,Lamar Jackson (QB),0,0,0,0,,33.1,Y,6,N
+2025,11,2025-T4,Justin,Seller,Denny,4-6,0.096,Brock Bowers (TE),0,0,0,0,,53.7,N,11,N
+2025,11,2025-T5,Colin,Seller,Mike,4-6,0.018,Jordan Mason (RB); Brandon Aiyuk (WR),0,1,0,0,,15.8,N,12,N
+2025,11,2025-T5,Mike,Buyer,Colin,5-5,0.388,Jaylen Warren (RB); Justin Herbert (QB) *likely kept*,1,0,0,0,,141.2,N,9,N
+2026,4,2026-T1,Justin,Season in progress,Moose,2-1,,Josh Allen (QB),0,0,0,0,,170.5,,,
+2026,4,2026-T1,Moose,Season in progress,Justin,1-2,,Bucky Irving (RB); Sam Darnold (QB),0,0,0,0,,228.7,,,
+2026,10,2026-T2,Bill,Season in progress,Jason,3-6,,Tyler Allgeier (RB); Jonah Coleman (RB); Chris Rodriguez Jr. (RB); Omar Cooper Jr. (WR),0,0,0,0,,103.6,,,
+2026,10,2026-T2,Jason,Season in progress,Bill,8-1,,Justin Jefferson (WR); Kenneth Walker III (RB); Aaron Jones Sr. (RB),0,0,0,0,,78.7,,,
+2026,10,2026-T3,Joe,Season in progress,Moose,6-2-1,,Tee Higgins (WR); Sam LaPorta (TE); Jonathan Taylor (RB),0,0,0,0,,72.0,,,
+2026,10,2026-T3,Moose,Season in progress,Joe,3-5-1,,Bhayshul Tuten (RB); Josh Downs (WR); Ollie Gordon II (RB),0,0,0,0,,71.5,,,

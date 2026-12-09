@@ -1,0 +1,142 @@
+owner,skill,rank,of,pct,detail,value
+Brent,Scoring,1,16,1.0,+3.2 pts/game vs league average,3.18
+Bill,Scoring,2,16,0.933,+3.0 pts/game vs league average,2.9938
+Keith,Scoring,3,16,0.867,+2.6 pts/game vs league average,2.5802
+Steve,Scoring,4,16,0.8,+2.5 pts/game vs league average,2.5014
+Simon,Scoring,5,16,0.733,+2.3 pts/game vs league average,2.3238
+Mike,Scoring,6,16,0.667,+2.3 pts/game vs league average,2.3159
+Kevin,Scoring,7,16,0.6,+0.8 pts/game vs league average,0.8371
+Joe,Scoring,8,16,0.533,+0.5 pts/game vs league average,0.5383
+Jason,Scoring,9,16,0.467,-0.0 pts/game vs league average,-0.0031
+Moose,Scoring,10,16,0.4,-0.5 pts/game vs league average,-0.5466
+Justin,Scoring,11,16,0.333,-3.0 pts/game vs league average,-3.0293
+Marchozzi,Scoring,12,16,0.267,-4.0 pts/game vs league average,-3.993
+Denny,Scoring,13,16,0.2,-4.0 pts/game vs league average,-4.039
+Chris,Scoring,14,16,0.133,-4.3 pts/game vs league average,-4.3385
+Colin,Scoring,15,16,0.067,-4.9 pts/game vs league average,-4.8676
+Cory,Scoring,16,16,0.0,-11.6 pts/game vs league average,-11.5769
+Brent,Luck,1,16,1.0,+0.5 wins a season vs what his scoring deserved,0.5435
+Colin,Luck,2,16,0.933,+0.5 wins a season vs what his scoring deserved,0.517
+Simon,Luck,3,16,0.867,+0.5 wins a season vs what his scoring deserved,0.5132
+Keith,Luck,4,16,0.8,+0.3 wins a season vs what his scoring deserved,0.271
+Mike,Luck,5,16,0.733,+0.2 wins a season vs what his scoring deserved,0.2057
+Denny,Luck,6,16,0.667,+0.1 wins a season vs what his scoring deserved,0.1417
+Bill,Luck,7,16,0.6,+0.1 wins a season vs what his scoring deserved,0.1125
+Moose,Luck,8,16,0.533,-0.0 wins a season vs what his scoring deserved,-0.016
+Justin,Luck,9,16,0.467,-0.1 wins a season vs what his scoring deserved,-0.1203
+Marchozzi,Luck,10,16,0.4,-0.3 wins a season vs what his scoring deserved,-0.2721
+Jason,Luck,11,16,0.333,-0.5 wins a season vs what his scoring deserved,-0.4523
+Joe,Luck,12,16,0.267,-0.6 wins a season vs what his scoring deserved,-0.5822
+Cory,Luck,13,16,0.2,-0.6 wins a season vs what his scoring deserved,-0.6364
+Kevin,Luck,14,16,0.133,-0.8 wins a season vs what his scoring deserved,-0.7918
+Chris,Luck,15,16,0.067,-0.9 wins a season vs what his scoring deserved,-0.8889
+Steve,Luck,16,16,0.0,-1.6 wins a season vs what his scoring deserved,-1.5909
+Bill,Close games,1,13,1.0,27-15 in games decided by under 5 points,0.6429
+Jason,Close games,2,13,0.917,21-14 in games decided by under 5 points,0.6
+Simon,Close games,3,13,0.833,25-19 in games decided by under 5 points,0.5682
+Justin,Close games,4,13,0.75,20-17 in games decided by under 5 points,0.5405
+Keith,Close games,5,13,0.667,21-19 in games decided by under 5 points,0.525
+Denny,Close games,6,13,0.583,16-15 in games decided by under 5 points,0.5161
+Brent,Close games,7,13,0.5,19-19 in games decided by under 5 points,0.5
+Moose,Close games,8,13,0.417,17-18 in games decided by under 5 points,0.4857
+Marchozzi,Close games,9,13,0.333,16-20 in games decided by under 5 points,0.4444
+Mike,Close games,10,13,0.25,16-20 in games decided by under 5 points,0.4444
+Joe,Close games,11,13,0.167,13-18 in games decided by under 5 points,0.4194
+Kevin,Close games,12,13,0.083,3-11 in games decided by under 5 points,0.2143
+Colin,Close games,13,13,0.0,3-12 in games decided by under 5 points,0.2
+Moose,Playoffs,1,13,1.0,12-5 in playoff games,0.7059
+Joe,Playoffs,2,13,0.917,11-6 in playoff games,0.6471
+Brent,Playoffs,3,13,0.833,14-8 in playoff games,0.6364
+Justin,Playoffs,4,13,0.75,7-4 in playoff games,0.6364
+Marchozzi,Playoffs,5,13,0.667,7-6 in playoff games,0.5385
+Mike,Playoffs,6,13,0.583,12-12 in playoff games,0.5
+Simon,Playoffs,7,13,0.5,12-12 in playoff games,0.5
+Bill,Playoffs,8,13,0.417,11-12 in playoff games,0.4783
+Kevin,Playoffs,9,13,0.333,3-4 in playoff games,0.4286
+Jason,Playoffs,10,13,0.25,5-8 in playoff games,0.3846
+Keith,Playoffs,11,13,0.167,9-16 in playoff games,0.36
+Denny,Playoffs,12,13,0.083,3-8 in playoff games,0.2727
+Colin,Playoffs,13,13,0.0,0-5 in playoff games,0.0
+Chris,Consistency,1,16,1.0,weekly scores typically swing 15 points,-15.2554
+Keith,Consistency,2,16,0.933,weekly scores typically swing 18 points,-18.1737
+Cory,Consistency,3,16,0.867,weekly scores typically swing 18 points,-18.3017
+Justin,Consistency,4,16,0.8,weekly scores typically swing 18 points,-18.3979
+Joe,Consistency,5,16,0.733,weekly scores typically swing 19 points,-18.5131
+Jason,Consistency,6,16,0.667,weekly scores typically swing 19 points,-18.5287
+Marchozzi,Consistency,7,16,0.6,weekly scores typically swing 19 points,-18.6863
+Mike,Consistency,8,16,0.533,weekly scores typically swing 19 points,-18.7547
+Brent,Consistency,9,16,0.467,weekly scores typically swing 19 points,-18.9164
+Colin,Consistency,10,16,0.4,weekly scores typically swing 19 points,-18.9887
+Simon,Consistency,11,16,0.333,weekly scores typically swing 19 points,-18.9898
+Bill,Consistency,12,16,0.267,weekly scores typically swing 19 points,-19.1919
+Kevin,Consistency,13,16,0.2,weekly scores typically swing 20 points,-19.5201
+Denny,Consistency,14,16,0.133,weekly scores typically swing 20 points,-19.6908
+Moose,Consistency,15,16,0.067,weekly scores typically swing 20 points,-19.8904
+Steve,Consistency,16,16,0.0,weekly scores typically swing 30 points,-29.9898
+Joe,Finishing,1,16,1.0,+4.5 pts/game better in the second half than the first,4.4609
+Jason,Finishing,2,16,0.933,+4.1 pts/game better in the second half than the first,4.0837
+Chris,Finishing,3,16,0.867,+3.4 pts/game better in the second half than the first,3.4452
+Moose,Finishing,4,16,0.8,+2.5 pts/game better in the second half than the first,2.4799
+Mike,Finishing,5,16,0.733,+0.6 pts/game better in the second half than the first,0.5985
+Brent,Finishing,6,16,0.667,+0.0 pts/game better in the second half than the first,0.0391
+Keith,Finishing,7,16,0.6,0.4 pts/game worse in the second half than the first,-0.3606
+Marchozzi,Finishing,8,16,0.533,0.4 pts/game worse in the second half than the first,-0.3623
+Simon,Finishing,9,16,0.467,1.2 pts/game worse in the second half than the first,-1.1756
+Colin,Finishing,10,16,0.4,1.4 pts/game worse in the second half than the first,-1.4155
+Denny,Finishing,11,16,0.333,1.6 pts/game worse in the second half than the first,-1.6379
+Bill,Finishing,12,16,0.267,2.5 pts/game worse in the second half than the first,-2.4551
+Kevin,Finishing,13,16,0.2,2.5 pts/game worse in the second half than the first,-2.4676
+Justin,Finishing,14,16,0.133,2.6 pts/game worse in the second half than the first,-2.5948
+Cory,Finishing,15,16,0.067,4.2 pts/game worse in the second half than the first,-4.2163
+Steve,Finishing,16,16,0.0,19.3 pts/game worse in the second half than the first,-19.3236
+Keith,Drafting,1,13,1.0,+3.0 spots per pick vs a typical pick at that slot,3.0428
+Justin,Drafting,2,13,0.917,+0.8 spots per pick vs a typical pick at that slot,0.8118
+Colin,Drafting,3,13,0.833,+0.8 spots per pick vs a typical pick at that slot,0.7822
+Kevin,Drafting,4,13,0.75,+0.6 spots per pick vs a typical pick at that slot,0.5776
+Bill,Drafting,5,13,0.667,+0.6 spots per pick vs a typical pick at that slot,0.5749
+Moose,Drafting,6,13,0.583,+0.6 spots per pick vs a typical pick at that slot,0.558
+Joe,Drafting,7,13,0.5,+0.3 spots per pick vs a typical pick at that slot,0.273
+Brent,Drafting,8,13,0.417,+0.1 spots per pick vs a typical pick at that slot,0.0549
+Simon,Drafting,9,13,0.333,-0.9 spots per pick vs a typical pick at that slot,-0.9135
+Mike,Drafting,10,13,0.25,-1.0 spots per pick vs a typical pick at that slot,-0.9612
+Jason,Drafting,11,13,0.167,-1.0 spots per pick vs a typical pick at that slot,-0.9684
+Marchozzi,Drafting,12,13,0.083,-1.1 spots per pick vs a typical pick at that slot,-1.0989
+Denny,Drafting,13,13,0.0,-1.9 spots per pick vs a typical pick at that slot,-1.9186
+Kevin,Keepers,1,13,1.0,+19.3 spots per keeper vs a typical pick in that round (13 keepers),19.3462
+Moose,Keepers,2,13,0.917,+18.1 spots per keeper vs a typical pick in that round (29 keepers),18.0586
+Joe,Keepers,3,13,0.833,+17.3 spots per keeper vs a typical pick in that round (27 keepers),17.2778
+Justin,Keepers,4,13,0.75,+17.0 spots per keeper vs a typical pick in that round (27 keepers),17.0444
+Denny,Keepers,5,13,0.667,+16.6 spots per keeper vs a typical pick in that round (32 keepers),16.5844
+Brent,Keepers,6,13,0.583,+16.4 spots per keeper vs a typical pick in that round (32 keepers),16.3687
+Simon,Keepers,7,13,0.5,+15.2 spots per keeper vs a typical pick in that round (30 keepers),15.24
+Jason,Keepers,8,13,0.417,+13.3 spots per keeper vs a typical pick in that round (31 keepers),13.2935
+Marchozzi,Keepers,9,13,0.333,+12.2 spots per keeper vs a typical pick in that round (26 keepers),12.25
+Mike,Keepers,10,13,0.25,+11.6 spots per keeper vs a typical pick in that round (29 keepers),11.6241
+Keith,Keepers,11,13,0.167,+3.6 spots per keeper vs a typical pick in that round (30 keepers),3.59
+Bill,Keepers,12,13,0.083,+3.4 spots per keeper vs a typical pick in that round (27 keepers),3.4185
+Colin,Keepers,13,13,0.0,-2.6 spots per keeper vs a typical pick in that round (11 keepers),-2.6364
+Joe,Lineups,1,12,1.0,"89.6% lineup efficiency, 11.7 pts/week left on the bench",0.8965
+Simon,Lineups,2,12,0.909,"89.5% lineup efficiency, 11.2 pts/week left on the bench",0.8952
+Colin,Lineups,3,12,0.818,"88.5% lineup efficiency, 11.7 pts/week left on the bench",0.885
+Mike,Lineups,4,12,0.727,"88.1% lineup efficiency, 13.5 pts/week left on the bench",0.8806
+Moose,Lineups,5,12,0.636,"87.8% lineup efficiency, 13.6 pts/week left on the bench",0.8776
+Brent,Lineups,6,12,0.545,"87.8% lineup efficiency, 13.9 pts/week left on the bench",0.8775
+Bill,Lineups,7,12,0.455,"87.6% lineup efficiency, 13.8 pts/week left on the bench",0.8757
+Jason,Lineups,8,12,0.364,"86.9% lineup efficiency, 14.3 pts/week left on the bench",0.8693
+Keith,Lineups,9,12,0.273,"86.2% lineup efficiency, 15.1 pts/week left on the bench",0.8619
+Justin,Lineups,10,12,0.182,"86.2% lineup efficiency, 14.8 pts/week left on the bench",0.8615
+Denny,Lineups,11,12,0.091,"86.0% lineup efficiency, 14.8 pts/week left on the bench",0.8599
+Marchozzi,Lineups,12,12,0.0,"85.4% lineup efficiency, 15.0 pts/week left on the bench",0.8542
+Joe,Waiver wire,1,13,1.0,293 starter points a season from undrafted pickups,292.55
+Simon,Waiver wire,2,13,0.917,283 starter points a season from undrafted pickups,283.2867
+Jason,Waiver wire,3,13,0.833,280 starter points a season from undrafted pickups,279.505
+Bill,Waiver wire,4,13,0.75,270 starter points a season from undrafted pickups,269.94
+Kevin,Waiver wire,5,13,0.667,256 starter points a season from undrafted pickups,255.9267
+Marchozzi,Waiver wire,6,13,0.583,238 starter points a season from undrafted pickups,238.3
+Keith,Waiver wire,7,13,0.5,237 starter points a season from undrafted pickups,236.77
+Brent,Waiver wire,8,13,0.417,221 starter points a season from undrafted pickups,221.145
+Justin,Waiver wire,9,13,0.333,220 starter points a season from undrafted pickups,219.975
+Denny,Waiver wire,10,13,0.25,216 starter points a season from undrafted pickups,215.6833
+Mike,Waiver wire,11,13,0.167,209 starter points a season from undrafted pickups,209.1583
+Moose,Waiver wire,12,13,0.083,203 starter points a season from undrafted pickups,203.49
+Colin,Waiver wire,13,13,0.0,144 starter points a season from undrafted pickups,144.45

@@ -1,0 +1,78 @@
+owner,kind,mid_pack,skill,rank,of,detail
+Bill,Strength,N,Close games,1,13,27-15 in games decided by under 5 points
+Bill,Strength,N,Scoring,2,16,+3.0 pts/game vs league average
+Bill,Strength,N,Waiver wire,4,13,270 starter points a season from undrafted pickups
+Bill,Weakness,N,Keepers,12,13,+3.4 spots per keeper vs a typical pick in that round (27 keepers)
+Bill,Weakness,N,Finishing,12,16,2.5 pts/game worse in the second half than the first
+Bill,Weakness,N,Consistency,12,16,weekly scores typically swing 19 points
+Brent,Strength,N,Scoring,1,16,+3.2 pts/game vs league average
+Brent,Strength,N,Luck,1,16,+0.5 wins a season vs what his scoring deserved
+Brent,Strength,N,Playoffs,3,13,14-8 in playoff games
+Brent,Weakness,Y,Waiver wire,8,13,221 starter points a season from undrafted pickups
+Chris,Strength,N,Consistency,1,16,weekly scores typically swing 15 points
+Chris,Strength,N,Finishing,3,16,+3.4 pts/game better in the second half than the first
+Chris,Weakness,N,Luck,15,16,-0.9 wins a season vs what his scoring deserved
+Chris,Weakness,N,Scoring,14,16,-4.3 pts/game vs league average
+Colin,Strength,N,Luck,2,16,+0.5 wins a season vs what his scoring deserved
+Colin,Strength,N,Drafting,3,13,+0.8 spots per pick vs a typical pick at that slot
+Colin,Strength,N,Lineups,3,12,"88.5% lineup efficiency, 11.7 pts/week left on the bench"
+Colin,Weakness,N,Waiver wire,13,13,144 starter points a season from undrafted pickups
+Colin,Weakness,N,Keepers,13,13,-2.6 spots per keeper vs a typical pick in that round (11 keepers)
+Colin,Weakness,N,Playoffs,13,13,0-5 in playoff games
+Cory,Strength,N,Consistency,3,16,weekly scores typically swing 18 points
+Cory,Weakness,N,Scoring,16,16,-11.6 pts/game vs league average
+Cory,Weakness,N,Finishing,15,16,4.2 pts/game worse in the second half than the first
+Cory,Weakness,N,Luck,13,16,-0.6 wins a season vs what his scoring deserved
+Denny,Strength,Y,Luck,6,16,+0.1 wins a season vs what his scoring deserved
+Denny,Weakness,N,Drafting,13,13,-1.9 spots per pick vs a typical pick at that slot
+Denny,Weakness,N,Playoffs,12,13,3-8 in playoff games
+Denny,Weakness,N,Lineups,11,12,"86.0% lineup efficiency, 14.8 pts/week left on the bench"
+Jason,Strength,N,Finishing,2,16,+4.1 pts/game better in the second half than the first
+Jason,Strength,N,Close games,2,13,21-14 in games decided by under 5 points
+Jason,Strength,N,Waiver wire,3,13,280 starter points a season from undrafted pickups
+Jason,Weakness,N,Drafting,11,13,-1.0 spots per pick vs a typical pick at that slot
+Jason,Weakness,N,Playoffs,10,13,5-8 in playoff games
+Joe,Strength,N,Finishing,1,16,+4.5 pts/game better in the second half than the first
+Joe,Strength,N,Lineups,1,12,"89.6% lineup efficiency, 11.7 pts/week left on the bench"
+Joe,Strength,N,Waiver wire,1,13,293 starter points a season from undrafted pickups
+Joe,Weakness,N,Close games,11,13,13-18 in games decided by under 5 points
+Joe,Weakness,N,Luck,12,16,-0.6 wins a season vs what his scoring deserved
+Justin,Strength,N,Drafting,2,13,+0.8 spots per pick vs a typical pick at that slot
+Justin,Strength,N,Consistency,4,16,weekly scores typically swing 18 points
+Justin,Strength,N,Close games,4,13,20-17 in games decided by under 5 points
+Justin,Weakness,N,Finishing,14,16,2.6 pts/game worse in the second half than the first
+Justin,Weakness,N,Lineups,10,12,"86.2% lineup efficiency, 14.8 pts/week left on the bench"
+Keith,Strength,N,Drafting,1,13,+3.0 spots per pick vs a typical pick at that slot
+Keith,Strength,N,Consistency,2,16,weekly scores typically swing 18 points
+Keith,Strength,N,Scoring,3,16,+2.6 pts/game vs league average
+Keith,Weakness,N,Keepers,11,13,+3.6 spots per keeper vs a typical pick in that round (30 keepers)
+Keith,Weakness,N,Playoffs,11,13,9-16 in playoff games
+Keith,Weakness,N,Lineups,9,12,"86.2% lineup efficiency, 15.1 pts/week left on the bench"
+Kevin,Strength,N,Keepers,1,13,+19.3 spots per keeper vs a typical pick in that round (13 keepers)
+Kevin,Strength,N,Drafting,4,13,+0.6 spots per pick vs a typical pick at that slot
+Kevin,Weakness,N,Close games,12,13,3-11 in games decided by under 5 points
+Kevin,Weakness,N,Luck,14,16,-0.8 wins a season vs what his scoring deserved
+Kevin,Weakness,N,Finishing,13,16,2.5 pts/game worse in the second half than the first
+Marchozzi,Strength,Y,Playoffs,5,13,7-6 in playoff games
+Marchozzi,Weakness,N,Lineups,12,12,"85.4% lineup efficiency, 15.0 pts/week left on the bench"
+Marchozzi,Weakness,N,Drafting,12,13,-1.1 spots per pick vs a typical pick at that slot
+Marchozzi,Weakness,N,Scoring,12,16,-4.0 pts/game vs league average
+Mike,Strength,N,Luck,5,16,+0.2 wins a season vs what his scoring deserved
+Mike,Strength,N,Finishing,5,16,+0.6 pts/game better in the second half than the first
+Mike,Strength,N,Lineups,4,12,"88.1% lineup efficiency, 13.5 pts/week left on the bench"
+Mike,Weakness,N,Waiver wire,11,13,209 starter points a season from undrafted pickups
+Mike,Weakness,N,Keepers,10,13,+11.6 spots per keeper vs a typical pick in that round (29 keepers)
+Mike,Weakness,N,Drafting,10,13,-1.0 spots per pick vs a typical pick at that slot
+Moose,Strength,N,Playoffs,1,13,12-5 in playoff games
+Moose,Strength,N,Keepers,2,13,+18.1 spots per keeper vs a typical pick in that round (29 keepers)
+Moose,Strength,N,Finishing,4,16,+2.5 pts/game better in the second half than the first
+Moose,Weakness,N,Consistency,15,16,weekly scores typically swing 20 points
+Moose,Weakness,N,Waiver wire,12,13,203 starter points a season from undrafted pickups
+Simon,Strength,N,Waiver wire,2,13,283 starter points a season from undrafted pickups
+Simon,Strength,N,Lineups,2,12,"89.5% lineup efficiency, 11.2 pts/week left on the bench"
+Simon,Strength,N,Luck,3,16,+0.5 wins a season vs what his scoring deserved
+Simon,Weakness,Y,Drafting,9,13,-0.9 spots per pick vs a typical pick at that slot
+Steve,Strength,N,Scoring,4,16,+2.5 pts/game vs league average
+Steve,Weakness,N,Finishing,16,16,19.3 pts/game worse in the second half than the first
+Steve,Weakness,N,Consistency,16,16,weekly scores typically swing 30 points
+Steve,Weakness,N,Luck,16,16,-1.6 wins a season vs what his scoring deserved

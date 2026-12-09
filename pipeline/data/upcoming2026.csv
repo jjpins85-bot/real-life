@@ -1,0 +1,7 @@
+week,team_a,team_b,a_before,b_before,a_if_win,a_if_loss,b_if_win,b_if_loss,leverage
+14,Moose,Keith,0.0,1.0,0.0,0.0,1.0,1.0,0.0
+14,Joe,Colin,1.0,0.0,1.0,1.0,0.0,0.0,0.0
+14,Marchozzi,Bill,0.133,0.327,0.279,0.0,0.624,0.0,0.903
+14,Mike,Simon,0.54,1.0,1.0,0.38,1.0,1.0,0.62
+14,Brent,Jason,0.0,1.0,0.0,0.0,1.0,1.0,0.0
+14,Denny,Justin,0.0,1.0,0.0,0.0,1.0,1.0,0.0
